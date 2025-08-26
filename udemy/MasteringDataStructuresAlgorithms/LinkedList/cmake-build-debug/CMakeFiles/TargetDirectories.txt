@@ -1,3 +1,0 @@
-H:/Documents/materi-pembelajaran/cLanguage/udemy/MasteringDataStructuresAlgorithms/LinkedList/cmake-build-debug/CMakeFiles/LinkedList.dir
-H:/Documents/materi-pembelajaran/cLanguage/udemy/MasteringDataStructuresAlgorithms/LinkedList/cmake-build-debug/CMakeFiles/edit_cache.dir
-H:/Documents/materi-pembelajaran/cLanguage/udemy/MasteringDataStructuresAlgorithms/LinkedList/cmake-build-debug/CMakeFiles/rebuild_cache.dir
